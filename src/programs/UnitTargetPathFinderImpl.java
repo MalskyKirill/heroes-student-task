@@ -100,11 +100,11 @@ public class UnitTargetPathFinderImpl implements UnitTargetPathFinder {
         return path; // возвращаем итоговый путь
     }
 
-    private static boolean inBounds(int x, int y) { // проверка границ поля
+    private boolean inBounds(int x, int y) { // проверка границ поля
         return x >= 0 && x < WIDTH && y >= 0 && y < HEIGHT;
     }
 
-    private static int idx(int x, int y) { // кодирование линейную адресацию
+    private int idx(int x, int y) { // кодирование линейную адресацию
         return x * HEIGHT + y;
     }
 }
